@@ -1,0 +1,183 @@
+* {
+    font-family: "Pacifico", cursive;
+    color: #d63384; /* dark pink */
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #fff4fb;
+    color: #444;
+    overflow-x: hidden;
+}
+
+/* Intro Screen */
+.center-screen {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.intro-box {
+    background: white;
+    padding: 30px;
+    width: 350px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(255, 100, 150, 0.3);
+}
+
+.intro-box input {
+    width: 80%;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 1px solid pink;
+}
+
+.intro-box button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: none;
+    background: hotpink;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    position: relative;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Card */
+.card {
+    background: white;
+    width: 350px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(255, 0, 98, 0.1);
+}
+
+/* BOUQUET NEW DESIGN */
+.bouquet {
+    margin-top: 20px;
+    position: relative;
+    animation: float 2.5s ease-in-out infinite;
+    display: inline-block;
+}
+
+/* Emoji flower head (rounded shape) */
+.bouquet-head {
+    font-size: 24px;
+    line-height: 24px;
+}
+
+
+/* Stems */
+.bouquet-stems {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: -5px;
+}
+
+.stem {
+    width: 6px;
+    height: 90px;
+    background: green;
+    border-radius: 3px;
+}
+
+/* Ribbon */
+.ribbon {
+    font-size: 32px;
+    margin-top: -5px;
+    text-align: center;
+}
+
+/* Float animation */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+/* Sparkles */
+.sparkle {
+    position: absolute;
+    font-size: 20px;
+    opacity: 0.9;
+    animation: sparkleMove 2s infinite linear;
+}
+
+.sparkle1 { top: -10px; left: -20px; animation-delay: .1s; }
+.sparkle2 { top: -15px; right: -25px; animation-delay: .3s; }
+.sparkle3 { bottom: 40px; right: -20px; animation-delay: .5s; }
+
+@keyframes sparkleMove {
+    0%   { transform: translateY(0) scale(1); opacity: 1; }
+    50%  { transform: translateY(-10px) scale(1.3); opacity: .8; }
+    100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+
+/* GIF */
+.gif {
+    margin-top: 15px;
+    width: 200px;
+    border-radius: 12px;
+}
+
+/* Trash */
+#trash-box {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #ffb3d9;
+    padding: 15px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 0 0 15px rgba(255, 0, 100, 0.2);
+    transition: transform .3s ease, opacity .6s ease;
+}
+/* PRESENTS PAGE */
+.presents {
+    text-align: center;
+    padding: 20px;
+}
+
+.presents-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* first row: 3 items */
+    gap: 12px;
+    margin: 20px auto;
+    width: 95%;
+}
+
+.present-card:nth-child(n+4) {
+    grid-column: span 1; /* row 2 */
+}
+
+/* Reduce card size */
+.present-card {
+    background: #ffe6f3;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(255, 80, 160, 0.2);
+    transition: transform .2s ease;
+}
+
+.present-card:hover {
+    transform: scale(1.06);
+}
+
+.present-img {
+    width: 100%;
+    border-radius: 10px;
+}
